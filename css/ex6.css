@@ -6,11 +6,11 @@
 :root{
     --white:rgba(255, 255, 255, 1);
     --white_alpha:rgba(197, 195, 188, 0.418);
-    --themecolor:#110f1f;
+    --themecolor:#02091f;
     
     --textcolor:#A7B9D8;
     --textcolor_l:#A7B9D8;
-    --textcolor_d:#110f1f;
+    --textcolor_d:#02091f;
     --textcolor_h:#E8E1CF;
     --textshadow:#d8cda7;
 
@@ -53,12 +53,29 @@ header{
 .logo{
     flex:1;
     text-align: center;
+    
 }
 
 .logo img{
-    width: 8%;
+    width: 100px;
+    height: auto;
     padding:10px;
+    border-radius: 50%;
 }
+
+.logo img:hover {
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: perspective(500px) rotateY(0deg);
+    }
+    to {
+        transform: perspective(500px) rotateY(360deg);
+    }
+}
+
 
 /*nav*/
 nav{
@@ -266,9 +283,10 @@ body{
     font-size: 1.3rem;
 }
 
+
 /*logo*/
 .logo img{
-    width: 30%;
+    width: 15%;
 }
 
 /*menu*/
