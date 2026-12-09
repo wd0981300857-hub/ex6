@@ -280,13 +280,13 @@ footer{
 @media only screen and (max-width: 768px) {
 
 body{
-    font-size: 1.3rem;
+    font-size: 1.1rem;
 }
 
 
 /*logo*/
 .logo img{
-    width: 15%;
+    width: 20%;
 }
 
 /*menu*/
